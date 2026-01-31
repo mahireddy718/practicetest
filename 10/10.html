@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile Card</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .profile-card {
+            width: 300px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+
+        .profile-card:hover {
+            transform: scale(1.02);
+        }
+
+        .profile-img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .name {
+            font-weight: bold;
+            margin: 8px 0;
+        }
+
+        .bio {
+            font-size: 13px;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .info div {
+            font-size: 13px;
+        }
+
+        .info span {
+            display: block;
+            font-weight: bold;
+        }
+
+        .btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            background-color: #007bff;
+            color: #fff;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        /* Responsive */
+        @media (max-width: 400px) {
+            .profile-card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4GUD9EcyO2CVpihobWgELpJeYmiA0FlPgIQ&s" alt="Profile" class="profile-img">
+
+        <div class="name">Mahi Reddy</div>
+        <div class="bio">Frontend developer who loves clean UI and JavaScript.</div>
+
+        <div class="info">
+            <div><span>12</span>Posts</div>
+            <div><span>364</span>Followers</div>
+            <div><span>476</span>Following</div>
+        </div>
+
+        <button class="btn">Follow</button>
+    </div>
+
+</body>
+</html>
